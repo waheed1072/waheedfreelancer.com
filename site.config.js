@@ -6,7 +6,7 @@ const site = {
     "Excel automation, VBA, data cleaning, dashboards and n8n / AI workflow automation for businesses worldwide. Plus a blog with practical guides and tools.",
   url: "https://www.waheedfreelancer.com",
   whatsapp: "923336630418", // digits only, used for wa.me links
-  email: "", // add your email, e.g. "hello@waheedfreelancer.com", and it appears on Contact and legal pages
+  email: "waheedfreelancing@gmail.com", // add your email, e.g. "hello@waheedfreelancer.com", and it appears on Contact and legal pages
   fiverr: "", // full profile URL (optional)
   upwork: "", // full profile URL (optional)
   linkedin: "", // full profile URL (optional)

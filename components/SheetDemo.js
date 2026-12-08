@@ -2,18 +2,18 @@
 import { useState } from "react";
 
 const messy = [
-  ["  ahmed raza ", "LAHORE", "03,450", "12/3/26"],
-  ["Sara Khan", "karachi ", "2150", "2026-03-14"],
-  ["  ahmed raza ", "LAHORE", "03,450", "12/3/26"],
-  ["J. MÜLLER", "wien", "€1.200", "14.03.2026"],
+  ["  ahmed raza ", "LAHORE", "03,450", "3/12/26"],
+  ["Sara Khan", "karachi ", "2150", "03/14/2026"],
+  ["  ahmed raza ", "LAHORE", "03,450", "3/12/26"],
+  ["J. MÜLLER", "wien", "€1.200", "03.14.2026"],
   ["emma brown", "London", "980.5", "Mar 15"],
 ];
 const clean = [
-  ["Ahmed Raza", "Lahore", "3,450", "12 Mar 2026"],
-  ["Sara Khan", "Karachi", "2,150", "14 Mar 2026"],
+  ["Ahmed Raza", "Lahore", "3,450", "03/12/2026"],
+  ["Sara Khan", "Karachi", "2,150", "03/14/2026"],
   null,
-  ["J. Müller", "Vienna", "1,200", "14 Mar 2026"],
-  ["Emma Brown", "London", "981", "15 Mar 2026"],
+  ["J. Müller", "Vienna", "1,200", "03/14/2026"],
+  ["Emma Brown", "London", "981", "03/15/2026"],
 ];
 
 export default function SheetDemo() {

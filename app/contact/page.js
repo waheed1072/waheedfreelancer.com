@@ -1,16 +1,17 @@
 import site, { waLink } from "../../site.config";
 import { PageHead } from "../../components/Blocks";
+import ContactForm from "../../components/ContactForm";
 
 export const metadata = {
   title: "Contact",
-  description: "Contact Waheed Arshad on WhatsApp for Excel, VBA, data cleaning and automation projects.",
+  description: "Contact Waheed Arshad by WhatsApp, email or the contact form for Excel, VBA, data cleaning and automation projects.",
   alternates: { canonical: "/contact/" },
 };
 
 export default function Contact() {
   return (
     <>
-      <PageHead title="Contact">The fastest way to reach me is WhatsApp. Send a short description and a sample file if you have one.</PageHead>
+      <PageHead title="Contact">The fastest way to reach me is WhatsApp. You can also email me or use the form below. Send a short description and a sample file if you have one.</PageHead>
       <section>
         <div className="wrap contact-grid">
           <div>
@@ -39,6 +40,9 @@ export default function Contact() {
               <dd>{site.country}, working with clients worldwide</dd>
             </dl>
           </div>
+        </div>
+        <div className="wrap contact-form-wrap">
+          <ContactForm />
         </div>
       </section>
     </>
