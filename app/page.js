@@ -1,8 +1,13 @@
 import Link from "next/link";
 import site, { waLink } from "../site.config";
 import SheetDemo from "../components/SheetDemo";
-import { CtaBand, PostCard, CaseList } from "../components/Blocks";
-import { services, cases, steps } from "../lib/data";
+import { CtaBand, PostCard } from "../components/Blocks";
+import { ProjectGrid } from "../components/Projects";
+import { services, steps } from "../lib/data";
+import { projects } from "../lib/projects";
+
+// Homepage picks: PDF data extraction, CRM data cleaning, VBA automation.
+const homeProjects = [1121, 1106, 1098].map((n) => projects.find((p) => p.no === n));
 import { getAllPosts } from "../lib/posts";
 
 export default function Home() {
@@ -55,8 +60,8 @@ export default function Home() {
             <h2>Results from recent projects</h2>
             <p>Client names are kept private. The numbers are real.</p>
           </div>
-          <CaseList cases={cases.slice(0, 3)} />
-          <p style={{ marginTop: 28 }}><Link href="/projects/">See all case studies</Link></p>
+          <ProjectGrid projects={homeProjects} />
+          <p style={{ marginTop: 28 }}><Link href="/projects/">See more projects</Link></p>
         </div>
       </section>
 
