@@ -15,7 +15,7 @@ const site = {
   linkedin: "", // full profile URL (optional)
   country: "Pakistan",
   yearsExperience: "20+",
-  projects: "1,000+",
+  projects: "1,100+",
   amazonAssociate: false, // set to true once you join Amazon Associates; adds the required statement
   legalUpdated: "19 November 2026",
 };

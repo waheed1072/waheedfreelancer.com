@@ -3,7 +3,7 @@ import { PageHead, CtaBand } from "../../components/Blocks";
 
 export const metadata = {
   title: "About",
-  description: "Waheed Arshad is an Excel, VBA and AI automation expert with more than 1,000 projects delivered for clients worldwide.",
+  description: "Waheed Arshad is an Excel, VBA and AI automation expert with more than 1,100 projects delivered for clients worldwide.",
   alternates: { canonical: "/about/" },
 };
 
@@ -24,8 +24,9 @@ export default function About() {
             </p>
             <p>
               Today, I work as a full-time freelancer through Fiverr and Upwork, as well as directly with clients. I have
-              delivered {site.projects} projects for businesses in Austria, Germany, the United Kingdom, the United States and
-              many other countries, ranging from sole traders to large sales teams.
+              delivered more than {site.projects.replace("+", "")} projects for businesses in the United States, Canada,
+              the United Kingdom, Germany, Austria, France, Spain, Sweden, Turkey, China, India, Malaysia, Indonesia,
+              Australia and many other countries, ranging from sole traders to large sales teams.
             </p>
             <p>
               My expertise has grown alongside my clients&apos; needs. In addition to VBA, Power Query and advanced formulas,
