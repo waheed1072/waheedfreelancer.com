@@ -3,7 +3,7 @@ import { PageHead, CtaBand } from "../../components/Blocks";
 
 export const metadata = {
   title: "About",
-  description: "Waheed Arshad is an Excel, VBA and AI automation specialist with over 1,000 projects delivered for clients worldwide.",
+  description: "Waheed Arshad is an Excel, VBA and AI automation expert with more than 1,000 projects delivered for clients worldwide.",
   alternates: { canonical: "/about/" },
 };
 
@@ -11,28 +11,29 @@ export default function About() {
   return (
     <>
       <PageHead title="About Waheed">
-        Excel specialist, automation builder and the person you message when a spreadsheet has become a problem.
+        Excel Expert and Automation Builder, helping businesses turn complex spreadsheets into reliable, efficient systems.
       </PageHead>
       <section>
         <div className="wrap two-col">
           <div className="prose" style={{ fontSize: "1.15rem" }}>
             <p>
-              I&apos;ve spent more than {site.yearsExperience.replace("+", "")} years working with Excel, and for most of that time I&apos;ve
-              been solving other people&apos;s data problems: reports that take days to build by hand, contact lists full of
-              duplicates, PDFs nobody wants to retype, and dashboards that never quite add up.
+              I have more than {site.yearsExperience.replace("+", "")} years of experience with Microsoft Excel, and for most
+              of that time I have specialised in solving data problems for businesses: reports that take days to prepare
+              manually, contact lists full of duplicates, PDF documents that need to be converted into usable data, and
+              dashboards that do not reconcile.
             </p>
             <p>
-              Today I work as a full-time freelancer on Fiverr, Upwork and directly with clients. I&apos;ve delivered
-              {" "}{site.projects} projects for businesses in Austria, Germany, the UK, the US and many other countries,
-              from one-person shops to large sales teams.
+              Today, I work as a full-time freelancer through Fiverr and Upwork, as well as directly with clients. I have
+              delivered {site.projects} projects for businesses in Austria, Germany, the United Kingdom, the United States and
+              many other countries, ranging from sole traders to large sales teams.
             </p>
             <p>
-              My toolkit has grown with the work. Alongside VBA, Power Query and advanced formulas, I now build
-              n8n and AI workflows, Python data pipelines, and small Windows, Android and web apps when a spreadsheet
-              is no longer the right tool.
+              My expertise has grown alongside my clients&apos; needs. In addition to VBA, Power Query and advanced formulas,
+              I develop n8n and AI-powered workflows, Python data pipelines, and custom Windows, Android and web
+              applications for situations where a spreadsheet is no longer the right solution.
             </p>
             <p>
-              On the <a href="/blog/">blog</a> I share practical guides and the tools I rely on day to day.
+              On my <a href="/blog/">blog</a>, I publish practical guides and recommend the tools I rely on in my daily work.
             </p>
           </div>
           <div>
