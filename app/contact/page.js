@@ -11,7 +11,7 @@ export const metadata = {
 export default function Contact() {
   return (
     <>
-      <PageHead title="Contact">The fastest way to reach me is WhatsApp. You can also email me or use the form below. Send a short description and a sample file if you have one.</PageHead>
+      <PageHead title="Contact">The fastest way to reach me is WhatsApp. You can also email me or use the form below. If you have a sample file, send it on WhatsApp or by email (dummy data is fine).</PageHead>
       <section>
         <div className="wrap contact-grid">
           <div>

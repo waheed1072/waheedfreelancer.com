@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import site from "../site.config";
+import site, { waLink } from "../site.config";
 
 // Messages are delivered to site.email through FormSubmit (formsubmit.co), which needs no server.
 // The first message ever sent triggers a one-time activation email to that address.
@@ -63,6 +63,10 @@ export default function ContactForm() {
       </label>
       <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="sr-only" aria-hidden="true" />
       <p className="form-hint"><b className="req">*</b> Required</p>
+      <p className="form-hint">
+        Have a file to share? Send it on <a href={waLink()} target="_blank" rel="noopener">WhatsApp</a> or email it to{" "}
+        <a href={`mailto:${site.email}`}>{site.email}</a>.
+      </p>
       <button type="submit" className="btn" disabled={status === "sending"}>
         {status === "sending" ? "Sending…" : "Send message"}
       </button>
