@@ -6,6 +6,7 @@ import site, { waLink } from "../site.config";
 export default function ContactForm() {
   const [status, setStatus] = useState("idle"); // idle | sending | sent | error
   const [last, setLast] = useState(null); // the message that failed, for the email fallback
+  const [reason, setReason] = useState(""); // error text from Web3Forms, shown small for troubleshooting
 
   async function onSubmit(e) {
     e.preventDefault();
@@ -14,6 +15,7 @@ export default function ContactForm() {
     if (data.botcheck) return; // spam bot filled the hidden field
     setStatus("sending");
     setLast(data);
+    setReason("");
     try {
       const res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
@@ -32,7 +34,8 @@ export default function ContactForm() {
       if (!res.ok || !json.success) throw new Error(json.message || `HTTP ${res.status}`);
       setStatus("sent");
       form.reset();
-    } catch {
+    } catch (err) {
+      setReason(err && err.message ? String(err.message) : "Network error");
       setStatus("error");
     }
   }
@@ -81,6 +84,7 @@ export default function ContactForm() {
         <div className="form-error" role="alert">
           <p>The message couldn&apos;t be sent. Your text is still in the form, so nothing is lost.</p>
           <a className="btn ghost" href={mailto}>Send it by email instead</a>
+          {reason && <p className="form-reason">Reason: {reason}</p>}
         </div>
       )}
     </form>

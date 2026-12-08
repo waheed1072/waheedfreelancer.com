@@ -365,3 +365,4 @@ section { padding: 88px 0; }
 .form-done { max-width: 640px; background: var(--green-wash); border: 1px solid #bfdccb; border-radius: 10px; padding: 32px; }
 .form-done p { color: var(--muted); }
 .form-error p { margin: 0 0 10px; }
+.form-reason { margin: 10px 0 0 !important; font-size: 0.82rem; color: var(--muted); }
