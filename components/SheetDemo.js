@@ -22,9 +22,9 @@ export default function SheetDemo() {
   return (
     <div className="sheet" aria-label="Example spreadsheet: messy customer data before and after cleaning">
       <div className="sheet-bar">
-        <span className="sheet-ref">{done ? "E2" : "A2"}</span>
+        <span className="sheet-ref">A2</span>
         <span className="sheet-fx">
-          {done ? <><b>=CLEANED</b>(Sales!A2:D6) &nbsp;4 rows, 1 duplicate removed</> : <>  ahmed raza </>}
+          {done ? <><b>✓ Cleaned:</b> 4 rows, 1 duplicate removed; names, cities, amounts and dates fixed</> : <>  ahmed raza </>}
         </span>
       </div>
       <table>
