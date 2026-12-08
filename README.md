@@ -35,7 +35,8 @@ Vercel detects Next.js automatically. No settings need changing.
 
 ## 4. Write a blog post
 
-1. Copy `content/posts/_TEMPLATE.md` and rename it, for example `best-laptops-for-excel.md`.
+1. Easiest: use the admin editor at https://www.waheedfreelancer.com/admin/ (see section 5 below).
+   Or copy `content/_POST_TEMPLATE.md` into `content/posts/` and rename it, for example `best-laptops-for-excel.md`.
    The file name becomes the URL: `/blog/best-laptops-for-excel/`.
 2. Edit the title, description, date and category at the top.
 3. Set `affiliate: true` if the post contains affiliate links. A disclosure box then appears at the top.
@@ -69,3 +70,22 @@ or ads later.
 
 The sample post `tools-for-excel-automation.md` uses placeholder links (`https://example.com/...`).
 Replace them with your real affiliate links, or delete the post.
+
+## 5. Admin editor (/admin/)
+
+Open https://www.waheedfreelancer.com/admin/ to edit blog posts, site settings (email, WhatsApp, links,
+counts) and the services list without touching code. It uses Sveltia CMS: every Save becomes a commit on
+GitHub, and Vercel puts the change live in about a minute.
+
+Sign in with either:
+
+- **Sign in with GitHub** (one-time setup): create a GitHub OAuth App at
+  https://github.com/settings/developers with Homepage URL `https://www.waheedfreelancer.com` and
+  Authorization callback URL `https://www.waheedfreelancer.com/api/callback/`. Then in Vercel open the
+  project, Settings > Environment Variables, add `GITHUB_CLIENT_ID` and `GITHUB_CLIENT_SECRET` from that
+  app, and redeploy.
+- **Sign in with token**: create a fine-grained token at https://github.com/settings/personal-access-tokens
+  with access to this repository only and "Contents: Read and write" permission, then paste it on the
+  admin sign-in screen.
+
+Page texts (About, Contact, homepage headline) are still edited in the files under `app/`.
