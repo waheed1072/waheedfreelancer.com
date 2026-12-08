@@ -364,3 +364,4 @@ section { padding: 88px 0; }
 .form-error { margin: 0; color: #9b2c2c; }
 .form-done { max-width: 640px; background: var(--green-wash); border: 1px solid #bfdccb; border-radius: 10px; padding: 32px; }
 .form-done p { color: var(--muted); }
+.form-error p { margin: 0 0 10px; }

@@ -7,6 +7,9 @@ const site = {
   url: "https://www.waheedfreelancer.com",
   whatsapp: "923336630418", // digits only, used for wa.me links
   email: "waheedfreelancing@gmail.com", // add your email, e.g. "hello@waheedfreelancer.com", and it appears on Contact and legal pages
+  // Web3Forms access key for the contact form. It is public by design: it only lets the form send
+  // messages to your inbox. Manage it at https://app.web3forms.com
+  web3formsKey: "50b2046e-dcc6-47d9-8d66-5139bb92c122",
   fiverr: "", // full profile URL (optional)
   upwork: "", // full profile URL (optional)
   linkedin: "", // full profile URL (optional)
