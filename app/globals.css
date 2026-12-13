@@ -60,13 +60,8 @@ p { margin: 0 0 1em; }
 .site-header { border-bottom: 1px solid var(--line); background: var(--paper); position: sticky; top: 0; z-index: 5; }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em; }
-.brand-mark {
-  width: 30px; height: 30px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 2px;
-}
-.brand-mark span { background: var(--green); border-radius: 2px; }
-.brand-mark span:nth-child(2) { background: var(--select); }
-.brand-mark span:nth-child(3) { background: var(--green-deep); }
-.brand-mark span:nth-child(4) { background: var(--line); }
+.brand-mark { width: 34px; height: 34px; flex: none; display: block; }
+.site-footer .bm-tile { fill: var(--green); }
 .nav { display: flex; gap: 4px; align-items: center; }
 .nav a { padding: 8px 12px; text-decoration: none; color: var(--ink); font-weight: 550; border-radius: 6px; }
 .nav a:hover { background: var(--green-wash); color: var(--green-deep); }
