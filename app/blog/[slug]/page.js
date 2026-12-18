@@ -63,7 +63,7 @@ export default async function PostPage({ params }) {
           )}
           <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
           <aside className="author-box">
-            <img className="avatar" src="/images/waheed-arshad.jpg" alt="Waheed Arshad" width="64" height="64" />
+            <img className="avatar" src="/images/blog/waheed-arshad.jpg" alt="Waheed Arshad" width="64" height="64" />
             <div>
               <p><strong style={{ color: "var(--ink)" }}>Written by {site.name}</strong>, Excel and automation specialist with {site.projects} client projects delivered.</p>
               <a href={waLink("Hi Waheed, I read your blog post and need help with")} target="_blank" rel="noopener">Need this done for you? Message me on WhatsApp.</a>
