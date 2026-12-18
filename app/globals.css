@@ -227,7 +227,7 @@ section { padding: 88px 0; }
 
 .author-box { display: flex; gap: 18px; align-items: flex-start; margin: 56px 0 0; padding: 24px; background: var(--white); border: 1px solid var(--line); border-radius: 8px; max-width: 680px; }
 .author-box p { margin: 0 0 10px; color: var(--muted); }
-.avatar { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--green-deep); color: var(--white); display: grid; place-items: center; font-weight: 800; font-size: 1.2rem; }
+.avatar { flex: none; width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: center 30%; background: var(--green-wash); border: 2px solid var(--white); box-shadow: 0 0 0 1px var(--line); }
 
 /* CTA band */
 .cta-band { background: var(--green-deep); color: var(--white); padding: 72px 0; }
