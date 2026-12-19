@@ -1,9 +1,9 @@
 import { PageHead, CtaBand } from "../../components/Blocks";
-import { services, steps } from "../../lib/data";
+import { services, steps, training } from "../../lib/data";
 
 export const metadata = {
   title: "Services",
-  description: "Excel automation, VBA, data cleaning, dashboards, PDF data extraction, n8n and AI workflow automation, and custom business apps.",
+  description: "Excel automation, VBA, data cleaning, dashboards, PDF data extraction, n8n and AI workflow automation, custom business apps, and Excel training by video call.",
   alternates: { canonical: "/services/" },
 };
 
@@ -24,6 +24,16 @@ export default function Services() {
               </div>
             ))}
           </div>
+          {training && (
+            <div className="training" id="excel-training">
+              <div>
+                <p className="training-tag">Training</p>
+                <h3>{training.title}</h3>
+                <p>{training.text}</p>
+              </div>
+              <ul>{training.items.map((i) => <li key={i}>{i}</li>)}</ul>
+            </div>
+          )}
         </div>
       </section>
       <section className="alt">

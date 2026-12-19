@@ -61,6 +61,18 @@
       ]
     }
   ],
+  "training": {
+    "title": "Excel Training via Video Call (Zoom, Google Meet etc.)",
+    "text": "Live one-to-one or small-group Excel training for you or your team over Zoom, Google Meet or Microsoft Teams. Sessions are built around your own workbooks, so what your staff learn in a session they can use the next day.",
+    "items": [
+      "Formulas, lookups and pivot tables for everyday reporting",
+      "Cleaning and preparing data with Power Query",
+      "Building and updating KPI dashboards",
+      "Reading and editing the VBA macros in your files",
+      "Handover training after I automate a process for you",
+      "Sessions arranged to suit your time zone"
+    ]
+  },
   "steps": [
     {
       "title": "Tell me the problem",

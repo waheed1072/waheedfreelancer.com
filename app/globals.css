@@ -435,3 +435,13 @@ section { padding: 88px 0; }
 }
 .sheet .sd-mail-body th:first-child, .sheet .sd-mail-body td:first-child { width: auto; background: none; color: inherit; text-align: left; font-size: 0.78rem; }
 .sheet .sd-mail-body th:first-child { background: #eef3f0; }
+
+/* Excel training block (Services page) */
+.training { display: grid; grid-template-columns: 1.1fr 1fr; gap: 40px; margin-top: 40px; padding: 32px 36px; background: var(--green-wash); border: 1px solid #c3dccd; border-left: 5px solid var(--green); border-radius: 10px; scroll-margin-top: 90px; }
+.training h3 { margin-bottom: 10px; }
+.training p { color: var(--muted); margin: 0; }
+.training .training-tag { font-size: 0.78rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green); margin-bottom: 8px; }
+.training ul { margin: 0; padding: 0; list-style: none; font-size: 0.96rem; align-self: center; }
+.training li { padding: 5px 0 5px 20px; position: relative; }
+.training li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 8px; background: var(--select); border-radius: 1px; }
+@media (max-width: 760px) { .training { grid-template-columns: 1fr; gap: 18px; padding: 24px 22px; } }
