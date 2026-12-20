@@ -2,6 +2,7 @@ import "./globals.css";
 import site from "../site.config";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import ChatWidget from "../components/ChatWidget";
 
 export const metadata = {
   metadataBase: new URL(site.url),
@@ -57,6 +58,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <ChatWidget />
       </body>
     </html>
   );
