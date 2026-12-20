@@ -29,7 +29,7 @@ export default function Home() {
             <div className="hero-facts">
               <div><strong>{site.yearsExperience}</strong>years with Excel</div>
               <div><strong>{site.projects}</strong>projects delivered</div>
-              <div><strong>Fiverr & Upwork</strong>trusted freelancer</div>
+              <div><strong>Fiverr Level 2</strong>trusted freelancer</div>
             </div>
           </div>
           <SheetDemo />
