@@ -90,5 +90,17 @@
       "title": "Delivery and support",
       "text": "You receive the finished files with simple instructions, plus revisions if anything needs adjusting."
     }
-  ]
+  ],
+  "websites": {
+    "title": "Websites for small businesses",
+    "text": "No website yet? I build simple one-page sites for local businesses, so customers can find your services, hours and phone number in one place. You see the first version before it goes online.",
+    "items": [
+      "One page with your services, photos and contact details",
+      "Works on phones, tablets and computers",
+      "Your own domain name, registered in your name",
+      "Fixed price agreed before I start"
+    ],
+    "demoUrl": "https://demo.waheedfreelancer.com/",
+    "email": "waheedbizsolutions@gmail.com"
+  }
 }

@@ -3,7 +3,7 @@ import site, { waLink } from "../site.config";
 import SheetDemo from "../components/SheetDemo";
 import { CtaBand, PostCard } from "../components/Blocks";
 import { ProjectGrid } from "../components/Projects";
-import { services, steps } from "../lib/data";
+import { services, steps, websites } from "../lib/data";
 import { projects } from "../lib/projects";
 
 // Homepage picks: PDF data extraction, CRM data cleaning, VBA automation.
@@ -53,6 +53,28 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {websites && (
+        <section className="websites" id="websites">
+          <div className="wrap">
+            <div>
+              <h2>{websites.title}</h2>
+              <p>{websites.text}</p>
+              <ul>{websites.items.map((i) => <li key={i}>{i}</li>)}</ul>
+              <div className="btn-row">
+                <a className="btn" href={websites.demoUrl}>See sample websites</a>
+              </div>
+              <p className="websites-mail">For website enquiries: <a href={`mailto:${websites.email}`}>{websites.email}</a></p>
+            </div>
+            <figure>
+              <a href={`${websites.demoUrl}plumbing/`}>
+                <img src="/images/sample-plumbing-website.webp" width="1265" height="690" loading="lazy" alt="Sample one-page website for a plumbing company, with a drawing of a house and its pipes" />
+              </a>
+              <figcaption>A sample website for a plumbing company. The business is invented.</figcaption>
+            </figure>
+          </div>
+        </section>
+      )}
 
       <section className="alt">
         <div className="wrap">

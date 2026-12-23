@@ -31,6 +31,10 @@ Files shared for a project are used only to complete that project. Client data i
 
 Waheed offers live one-to-one or small-group Excel training by video call (Zoom, Google Meet or Microsoft Teams). Sessions are built around your own workbooks and arranged to suit your time zone. See the Services page (/services/) for the topics covered.
 
+## Websites for small businesses
+
+Waheed builds simple one-page websites for small businesses that do not have a website yet. The site shows the business's services, photos, hours and contact details, works on phones, and uses a domain name registered in the business owner's name. The price is agreed before work starts. Sample websites are at https://demo.waheedfreelancer.com/ and the businesses in them are invented. For website enquiries, email waheedbizsolutions@gmail.com.
+
 ## Pages on this website
 
 - Services: /services/

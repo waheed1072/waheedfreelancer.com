@@ -20,6 +20,7 @@ export default function Footer() {
               <li><Link href="/blog/">Blog</Link></li>
               <li><Link href="/about/">About</Link></li>
               <li><Link href="/services/#excel-training">Excel Training</Link></li>
+              <li><Link href="/#websites">Small business websites</Link></li>
             </ul>
           </div>
           <div>

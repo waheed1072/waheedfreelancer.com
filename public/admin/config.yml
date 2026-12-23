@@ -89,6 +89,16 @@ collections:
               - { name: title, label: Title, widget: string }
               - { name: text, label: Short description, widget: text }
               - { name: items, label: Bullet points, label_singular: Bullet point, widget: list, field: { name: item, label: Bullet point, widget: string } }
+          - name: websites
+            label: Websites for small businesses (home page)
+            widget: object
+            required: false
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Short description, widget: text }
+              - { name: items, label: Bullet points, label_singular: Bullet point, widget: list, field: { name: item, label: Bullet point, widget: string } }
+              - { name: demoUrl, label: "Sample websites address (end with /)", widget: string }
+              - { name: email, label: "Email for website enquiries", widget: string }
           - name: steps
             label: Steps
             label_singular: Step

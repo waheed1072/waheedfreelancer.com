@@ -446,6 +446,23 @@ section { padding: 88px 0; }
 .training li::before { content: ""; position: absolute; left: 0; top: 14px; width: 8px; height: 8px; background: var(--select); border-radius: 1px; }
 @media (max-width: 760px) { .training { grid-template-columns: 1fr; gap: 18px; padding: 24px 22px; } }
 
+/* Websites for small businesses (home page) */
+.websites { background: var(--green-deep); color: var(--white); scroll-margin-top: 68px; }
+.websites .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; }
+.websites .wrap > * { min-width: 0; }
+.websites p { color: #dcebe2; }
+.websites a:not(.btn) { color: var(--white); }
+.websites ul { margin: 0 0 24px; padding: 0; list-style: none; }
+.websites li { padding: 5px 0 5px 20px; position: relative; }
+.websites li::before { content: ""; position: absolute; left: 0; top: 15px; width: 8px; height: 8px; background: var(--select); border-radius: 1px; }
+.websites .btn { background: var(--select); border-color: var(--select); color: var(--ink); }
+.websites .btn:hover { background: var(--white); border-color: var(--white); color: var(--ink); }
+.websites-mail { margin: 20px 0 0; overflow-wrap: anywhere; }
+.websites figure { margin: 0; }
+.websites img { display: block; width: 100%; border-radius: 8px; }
+.websites figcaption { margin-top: 10px; font-size: 0.92rem; color: #dcebe2; }
+@media (max-width: 860px) { .websites .wrap { grid-template-columns: 1fr; gap: 32px; } }
+
 /* Website chat assistant */
 .chat { position: fixed; right: 20px; bottom: 20px; z-index: 50; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; font-family: var(--sans); }
 .chat-fab { display: inline-flex; align-items: center; gap: 8px; height: 52px; padding: 0 20px 0 16px; border: 0; border-radius: 999px; background: var(--green-deep); color: var(--white); font: inherit; font-weight: 650; font-size: 0.98rem; cursor: pointer; box-shadow: 0 10px 28px -8px rgba(15,77,47,.55); }
