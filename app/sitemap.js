@@ -7,7 +7,7 @@ export const dynamic = "force-static";
 
 export default function sitemap() {
   const pages = ["", "services", "projects", "projects/all", "about", "contact", "blog", "privacy-policy", "affiliate-disclosure", "disclaimer", "terms", "cookie-policy"];
-  const posts = getAllPosts();
+  const posts = getAllPosts().filter((p) => !p.canonical);
   const cats = [...new Set(posts.map((p) => p.category))];
   return [
     ...pages.map((p) => ({ url: `${site.url}/${p ? p + "/" : ""}`, changeFrequency: "monthly", priority: p === "" ? 1 : 0.7 })),

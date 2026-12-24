@@ -206,6 +206,7 @@ section { padding: 88px 0; }
 .prose table { border-collapse: collapse; width: 100%; font-family: var(--sans); font-size: 0.92rem; margin: 1.5em 0; }
 .prose th, .prose td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
 .prose th { background: var(--green-wash); }
+@media (max-width: 640px) { .prose table { display: block; overflow-x: auto; } }
 .prose a.aff { font-weight: 600; }
 .prose img { border-radius: 8px; }
 

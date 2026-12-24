@@ -42,6 +42,7 @@ collections:
         hint: "Each category gets its own page on the blog."
       - { name: affiliate, label: "Contains affiliate links", widget: boolean, default: false, required: false, hint: "Shows the affiliate disclosure box at the top of the post." }
       - { name: draft, label: "Draft (hide from the website)", widget: boolean, default: false, required: false, hint: "Switch on to save a post without publishing it yet." }
+      - { name: canonical, label: "Original article address (optional)", widget: string, required: false, hint: "Only when the same article is also on another site: paste its full address there." }
       - { name: body, label: Article, widget: markdown }
 
   - name: settings
