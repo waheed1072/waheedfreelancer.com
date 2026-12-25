@@ -38,7 +38,7 @@ collections:
       - name: category
         label: Category
         widget: select
-        options: [Excel, Automation, Data Cleaning, Dashboards, Python, Tools]
+        options: [Excel, Automation, AI Tools, Google Sheets, Small Business, "Websites & Apps", Freelancing]
         hint: "Each category gets its own page on the blog."
       - { name: affiliate, label: "Contains affiliate links", widget: boolean, default: false, required: false, hint: "Shows the affiliate disclosure box at the top of the post." }
       - { name: draft, label: "Draft (hide from the website)", widget: boolean, default: false, required: false, hint: "Switch on to save a post without publishing it yet." }

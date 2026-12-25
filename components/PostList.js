@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { formatDate } from "../lib/posts";
+import { CATEGORIES } from "../lib/categories";
 
 export const slugify = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
 
 export function CategoryFilter({ posts, current }) {
-  const cats = [...new Set(posts.map((p) => p.category))].sort();
+  const cats = [...new Set([...CATEGORIES.map((c) => c.name), ...posts.map((p) => p.category)])];
   if (cats.length < 2) return null;
   return (
     <nav className="filters" aria-label="Categories">
