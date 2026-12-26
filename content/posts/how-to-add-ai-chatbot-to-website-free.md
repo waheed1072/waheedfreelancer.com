@@ -63,7 +63,7 @@ Its plugin page lists knowledge features, usage limits and statistics under the 
 
 This is what I did. You write a small program that takes the visitor's question, adds your business information and asks Gemini for a reply. You control the wording and the rules, and there's no other company's badge on the window. You also have to look after it: Google changes its models and limits, and nobody else will update your code.
 
-One thing people miss is the hosting. Vercel is popular for sites like this, but [its terms](https://vercel.com/legal/terms) say the free Hobby plan is for personal or non-commercial use only. A business website needs a paid plan there, or another host whose free plan allows business use. Check this before you call the whole thing free.
+One thing people miss is the hosting. Vercel is popular for sites like this, but [its terms](https://vercel.com/legal/terms) say the free Hobby plan is for personal or non-commercial use only. A business website needs a paid plan there, or another host whose free plan allows business use. Check this before you call the whole thing free. If you do go with Vercel, I have a separate guide to [using a Hostinger domain in Vercel](/blog/use-hostinger-domain-in-vercel/).
 
 ## What the free Gemini tier gives you
 
