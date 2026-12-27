@@ -11,7 +11,7 @@ This guide shows how to do bookkeeping in Excel with five sheets: a list of acco
 
 You can follow along with the [free bookkeeping template](/downloads/how-to-do-bookkeeping-in-excel.xlsx). The print shop in it is invented, and so are all its customers and amounts.
 
-This article covers record keeping only. Tax rules, sales tax or VAT, payroll and depreciation differ by country, so ask an accountant where you live about those.
+This article covers record keeping only. Tax rules, sales tax or VAT, payroll and depreciation differ by country, so ask an accountant where you live about those. If you only need to add up staff hours, use my [Excel timesheet with overtime](/blog/employee-timesheet-excel-overtime/).
 
 **In this article**
 
