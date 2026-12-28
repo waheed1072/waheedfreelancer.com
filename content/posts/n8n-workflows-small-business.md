@@ -290,7 +290,7 @@ The numbers below were checked on December 25, 2026. Look at [n8n's pricing page
 
 The Community edition has no license fee. You run it on your own computer or a rented server. A computer that sleeps at night won't run your 8:00 AM summary, so most people need a server that stays on.
 
-You also become the IT department: updates, backups and security are yours. Back up the encryption key along with the data, because without it n8n can't read your saved logins. Use Docker. The npm install that many older guides show is [deprecated since version 3.0](https://docs.n8n.io/deploy/host-n8n).
+You also become the IT department: updates, backups and security are yours. Back up the encryption key along with the data, because without it n8n can't read your saved logins. Use Docker. My guide shows how to [self-host n8n for free](/blog/self-host-n8n-free/) on a laptop or a server. The npm install that many older guides show is [deprecated since version 3.0](https://docs.n8n.io/deploy/host-n8n).
 
 ### n8n Cloud
 
