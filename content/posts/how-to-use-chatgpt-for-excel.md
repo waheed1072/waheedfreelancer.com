@@ -410,7 +410,7 @@ Ask your employer or client first, and follow their rules. OpenAI says it [may u
 
 ### ChatGPT or Claude for Excel?
 
-For a formula or a macro in a chat, either can do it. Give both the same prompt and run the same tests on the answers. Both companies also have an Excel add-in. [Anthropic's page for Claude in Excel](https://claude.com/docs/office-agents/excel) lists it for the Pro, Max, Team and Enterprise plans, says Excel 2016 and 2019 aren't supported, and says macros aren't either (checked on December 27, 2026). If you already pay for one of them, begin with that one.
+For a formula or a macro in a chat, either can do it. Give both the same prompt and run the same tests on the answers. Both companies also have an Excel add-in. [Anthropic's page for Claude in Excel](https://claude.com/docs/office-agents/excel) lists it for the Pro, Max, Team and Enterprise plans, says Excel 2016 and 2019 aren't supported, and says macros aren't either (checked on December 27, 2026). If you already pay for one of them, begin with that one. If you use Microsoft 365, see [Claude in Excel compared with Copilot](/blog/claude-in-excel-vs-copilot/) too.
 
 ## Start with one formula
 
