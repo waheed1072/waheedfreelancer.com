@@ -238,6 +238,8 @@ If it doesn't, look at the size of the difference:
 - **It divides by 9.** Two digits may be swapped, such as 540 typed as 450. The difference is 90.
 - **It's a payment from the last few days.** The bank may not have processed it yet. Write that amount in the Not cleared yet column, and check that it appears next month.
 
+If several things are wrong at once, a full [bank reconciliation in Excel](/blog/bank-reconciliation-in-excel/) compares the two lists line by line.
+
 Count the cash too. For a credit card, enter the amount you owe as a negative balance.
 
 Never add a row called "adjustment" to make the number fit. You'd be hiding the mistake, and it will be harder to find in June.
