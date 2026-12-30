@@ -280,6 +280,8 @@ Use **Append or Update Row** and match on something unique, such as an order num
 
 This one is easy to miss when you connect Google to your own copy of n8n. You create a Google Cloud app for the login, and if its user type is External and its status stays on Testing, [Google ends the connection after 7 days](https://developers.google.com/identity/protocols/oauth2). Everything works for a week and then stops. Change the publishing status, or choose Internal if you have Google Workspace. On n8n Cloud, you can use the **Sign in with Google** button and skip that setup.
 
+My guide shows how to [connect n8n to Google Sheets](/blog/n8n-google-sheets-integration/#login-expires-after-a-few-days) and lists each fix.
+
 Changing your Google password can also end a connection that has access to Gmail. Reconnect it the same day, and let the error workflow tell you if you forget.
 
 ## What it costs to run

@@ -463,6 +463,6 @@ It can be, if you look after it. n8n holds the logins to your email, sheets and 
 
 ## Start on the laptop
 
-Install it on your own computer first, build one small workflow and do one test restore. If you still use it after a couple of weeks, rent a server and move it.
+Install it on your own computer first, build one small workflow and do one test restore. An easy first one is to [connect n8n to Google Sheets](/blog/n8n-google-sheets-integration/) and read a list. If you still use it after a couple of weeks, rent a server and move it.
 
 If you'd rather have someone set up n8n, build the workflows and show you how to run them, that's part of my [AI and n8n workflow automation service](/services/). [Send me a message](/contact/) with the apps you use and the job you want to automate.

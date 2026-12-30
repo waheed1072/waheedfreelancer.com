@@ -431,7 +431,7 @@ A script can do more than email. For one client I wrote a [two-way MasterSheet i
 
 Look at n8n when the job leaves Google. Perhaps a new row should also send a WhatsApp message, create an invoice in your accounts program or wait two days and then check for a reply. You see the steps as boxes on a screen, so someone who doesn't read code can follow them. One [error workflow](https://docs.n8n.io/build/flow-logic/handle-errors-gracefully) can also report failures from many workflows.
 
-The cost is setup. You need n8n's paid cloud service or your own copy, and a copy you host yourself also needs Google login credentials made in Google Cloud Console. I've written about [ten n8n workflows for small businesses](/blog/n8n-workflows-small-business/) and [how to run n8n yourself for free](/blog/self-host-n8n-free/).
+The cost is setup. You need n8n's paid cloud service or your own copy, and a copy you host yourself also needs Google login credentials made in Google Cloud Console. The steps are in my guide to the [n8n and Google Sheets connection](/blog/n8n-google-sheets-integration/). I've written about [ten n8n workflows for small businesses](/blog/n8n-workflows-small-business/) and [how to run n8n yourself for free](/blog/self-host-n8n-free/).
 
 ## Common questions
 
