@@ -402,7 +402,7 @@ There is a free plan, and asking for a formula in a normal chat works on it. Ope
 
 ### Can ChatGPT open my Excel file?
 
-Yes, you can attach .xls, .xlsx and .csv files. It reads the data with Python code, so it isn't the same as opening the workbook in Excel. Don't expect it to run your macros.
+Yes, you can attach .xls, .xlsx and .csv files. It reads the data with Python code, so it isn't the same as opening the workbook in Excel. Don't expect it to run your macros. If your data is in a PDF, I have a separate guide on how to [extract data from PDF to Excel using AI](/blog/extract-data-from-pdf-to-excel-ai/).
 
 ### Is it safe to upload company data?
 

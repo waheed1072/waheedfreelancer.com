@@ -64,7 +64,7 @@ Neither of the two starting balances was the right one. The shop really has 7,04
 
 Download the statement as a CSV or Excel file if your bank offers one. In Excel, use **Data > Get Data > From File > From Text/CSV**, look at the preview, and load it. Opening a CSV by double-clicking works too, but you get no preview, and dates can be read in the wrong order.
 
-If all you have is a PDF, [Microsoft lists](https://support.microsoft.com/en-us/excel/import-data-from-data-sources-power-query) **From PDF** in the same menu. It shows the tables it finds in the file, and you pick the ones you want. Compare the number of lines and the totals with the PDF afterwards, because a table that runs over several pages may arrive in pieces.
+If all you have is a PDF, [Microsoft lists](https://support.microsoft.com/en-us/excel/import-data-from-data-sources-power-query) **From PDF** in the same menu. It shows the tables it finds in the file, and you pick the ones you want. Compare the number of lines and the totals with the PDF afterwards, because a table that runs over several pages may arrive in pieces. For a scanned statement, see how to [extract data from PDF to Excel using AI](/blog/extract-data-from-pdf-to-excel-ai/), and read its privacy section first.
 
 Then make two sheets, `Bank` and `Books`, each with Date, Description and Amount. Click inside each list, press `Ctrl+T`, and name the tables `Bank` and `Books` on the **Table Design** tab. The formulas below use those names. My guide to [Excel tables](/blog/excel-tables-guide/) explains how they work.
 
