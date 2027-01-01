@@ -49,7 +49,7 @@ These things can still cost money:
 - AI models, WhatsApp messages and other paid services your workflows call
 - Docker Desktop, for bigger companies. It's free for personal use, and for businesses with [fewer than 250 employees and less than $10 million in annual revenue](https://docs.docker.com/subscription/desktop-license/)
 
-The free edition also leaves out a few features, such as sharing workflows between users and single sign-on. Compare [the editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) if you're setting this up for a team.
+The free edition also leaves out a few features, such as sharing workflows between users and single sign-on. Compare [the editions](https://docs.n8n.io/deploy/host-n8n/community-edition-features) if you're setting this up for a team. If you haven't settled on a tool yet, I compare the costs and limits in [n8n vs Make vs Zapier](/blog/n8n-vs-make-vs-zapier/).
 
 ## What you need
 
