@@ -398,7 +398,7 @@ If the two disagree, don't assume the formula is wrong. Look at the row that mak
 
 ### Is ChatGPT free for Excel help?
 
-There is a free plan, and asking for a formula in a normal chat works on it. OpenAI's [free tier page](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) says it includes data analysis and file uploads, each with its own usage limit (checked on December 27, 2026). The limits change, so look at that page for the current ones.
+There is a free plan, and asking for a formula in a normal chat works on it. For cleaning, dashboards and other chats too, see how to [use AI in Excel for free](/blog/how-to-use-ai-in-excel-for-free/). OpenAI's [free tier page](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) says it includes data analysis and file uploads, each with its own usage limit (checked on December 27, 2026). The limits change, so look at that page for the current ones.
 
 ### Can ChatGPT open my Excel file?
 

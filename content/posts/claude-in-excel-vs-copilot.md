@@ -312,7 +312,7 @@ Cost per user is where small teams get caught. Five people with an AI seat they 
 
 ### Is Claude in Excel free?
 
-No. Anthropic lists it for paid plans only, starting with Pro at $20 a month (checked on December 28, 2026). You can still ask for a formula in the free Claude chat and paste it into Excel yourself.
+No. Anthropic lists it for paid plans only, starting with Pro at $20 a month (checked on December 28, 2026). You can still ask for a formula in the free Claude chat and paste it into Excel yourself. I explain that method in [how to use AI in Excel for free](/blog/how-to-use-ai-in-excel-for-free/).
 
 ### Can I use both together?
 
