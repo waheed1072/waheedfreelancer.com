@@ -228,7 +228,7 @@ Special pay:   =ROUND(E4*G4*Settings!$B$10,2)
 
 These are on the Summary sheet, where column G holds the hourly rate. Over the two weeks Sam has 77 normal hours at 22.50, which is 1,732.50. His 3.5 overtime hours at time and a half come to 118.13. Together that's 1,850.63.
 
-This is gross pay, before tax and other deductions. The template doesn't calculate those, and the hourly rate may not be the whole story either. In the US, for instance, overtime is based on the "regular rate", which includes most other pay for the work, so bonuses can raise it. Ask your payroll provider if you pay anything on top of the hourly wage.
+This is gross pay, before tax and other deductions. The template doesn't calculate those (my [Google Sheets payroll template](/blog/google-sheets-payroll-template/) has places for deductions and payslips), and the hourly rate may not be the whole story either. In the US, for instance, overtime is based on the "regular rate", which includes most other pay for the work, so bonuses can raise it. Ask your payroll provider if you pay anything on top of the hourly wage.
 
 ### Rounding rules
 

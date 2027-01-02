@@ -185,7 +185,7 @@ function emailInvoicePdf() {
 }
 ```
 
-Run `emailInvoicePdf`. The other function, `tabToPdf`, does the converting, and you can use it for any tab.
+Run `emailInvoicePdf`. The other function, `tabToPdf`, does the converting, and you can use it for any tab. My [Google Sheets payroll template](/blog/google-sheets-payroll-template/) uses it to email payslips.
 
 ### Exporting one tab
 
