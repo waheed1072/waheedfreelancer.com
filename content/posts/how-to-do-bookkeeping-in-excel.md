@@ -174,7 +174,7 @@ For the print shop in January that's 2,523.50 - 366.15 - 1,152.59 = 1,004.76.
 
 This is profit on money that has moved. A job you finished in January and got paid for in March shows up in March. That's called the cash basis. The other way, the accrual basis, counts income when you earn it. Which one you may or must use for tax depends on where you are, so ask before your first return.
 
-Profit also isn't the same as money in the bank. In January the owner put in 2,000.00, so the balance went up by far more than the profit.
+Profit also isn't the same as money in the bank. In January the owner put in 2,000.00, so the balance went up by far more than the profit. To plan the bank balance for the months ahead, make a [cash flow forecast in Excel](/blog/cash-flow-forecast-excel/).
 
 ### Comparing with last month
 

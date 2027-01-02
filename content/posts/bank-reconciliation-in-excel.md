@@ -377,7 +377,7 @@ Not with the formulas above, because they compare one line with one line. If a c
 
 ### What is a book balance?
 
-It's the amount of money your own records say is in the account on a given date. It's also called the cash book or ledger balance. It includes checks you've written that the bank hasn't paid yet, so it can be lower than what you see in your banking app. Look at it before you spend money that a check is about to use.
+It's the amount of money your own records say is in the account on a given date. It's also called the cash book or ledger balance. It includes checks you've written that the bank hasn't paid yet, so it can be lower than what you see in your banking app. Look at it before you spend money that a check is about to use. It's also the right opening figure for a [cash flow forecast in Excel](/blog/cash-flow-forecast-excel/).
 
 ## Try it on one finished month
 
