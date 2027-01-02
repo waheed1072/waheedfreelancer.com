@@ -27,7 +27,7 @@ export default async function PostPage({ params }) {
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) notFound();
-  const related = getAllPosts().filter((p) => p.slug !== slug).slice(0, 3);
+  const related = getAllPosts().filter((p) => p.slug !== slug).slice(0, 9);
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -82,6 +82,9 @@ export default async function PostPage({ params }) {
           <div className="wrap">
             <div className="section-head"><h2>Keep reading</h2></div>
             <div className="post-grid">{related.map((p) => <PostCard key={p.slug} post={p} />)}</div>
+            <div className="btn-row" style={{ marginTop: 48, justifyContent: "center" }}>
+              <Link className="btn" href="/blog/">Read more articles</Link>
+            </div>
           </div>
         </section>
       )}
